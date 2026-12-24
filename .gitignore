@@ -41,7 +41,11 @@ yarn-error.log*
 next-env.d.ts
 
 # Local Claude Code settings
-.claude/
+# Track only the shared verify skill; the rest stays local
+.claude/*
+!.claude/skills/
+.claude/skills/*
+!.claude/skills/verify/
 
 # Keep the example template tracked
 !.env.example
